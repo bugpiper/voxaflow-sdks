@@ -54,3 +54,21 @@ Styling is intentionally light (inline) for v0 — the Midnight Intelligence des
 pnpm install
 pnpm --filter @voxaflow/react build
 ```
+
+## Video layout — `VideoGrid`
+
+Equal 16:9 tiles that resize with the number of people and the space available; people with the
+camera off get an avatar tile of the same size; portrait phone cameras are shown whole (never
+cropped); the active speaker gets a ring but nobody moves; a screen share takes the main view with
+everyone in a strip below; click a tile to pin it.
+
+```tsx
+import { useVoxaCall, VideoGrid } from '@voxaflow/react';
+
+function Consult() {
+  const { call } = useVoxaCall();
+  return <div style={{ height: 520 }}><VideoGrid room={call?.lkRoom} /></div>;
+}
+```
+
+Pass any LiveKit `Room` (calls or meetings). The grid fills its parent, so give the parent a height.
