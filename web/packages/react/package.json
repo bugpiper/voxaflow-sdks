@@ -1,6 +1,6 @@
 {
   "name": "@voxaflow/react",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "React hooks + components for the Voxa Flow Web SDK (built on @voxaflow/web-core).",
   "type": "module",
   "main": "./dist/index.cjs",

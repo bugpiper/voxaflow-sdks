@@ -1,6 +1,6 @@
 {
   "name": "@voxaflow/web-core",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Voxa Flow Web SDK core — framework-agnostic client wrapping livekit-client + the Voxa realtime/REST API.",
   "type": "module",
   "main": "./dist/index.cjs",
