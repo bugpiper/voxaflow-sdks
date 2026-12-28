@@ -10,7 +10,7 @@ The **public API is conceptually identical across platforms** — only language 
 |----------|------|--------|
 | Flutter (Dart) | [`flutter/voxaflow_flutter`](flutter/voxaflow_flutter) | **v0** — client, call, meeting, chat, copilot, **directed ring**, **prebuilt UI**, `VoxaCallKit` |
 | Web core (TypeScript) | [`web/packages/web-core`](web/packages/web-core) | **v0** — full client + sessions + ring + push |
-| React (components/hooks) | [`web/packages/react`](web/packages/react) | **v0** — `CallView`/`ChatWidget`/`CopilotPanel`/`IncomingCallModal` + hooks |
+| React (components/hooks) | [`web/packages/react`](web/packages/react) | **v0** — `CallView`/`VideoGrid`/`ChatWidget`/`CopilotPanel`/`IncomingCallModal` + hooks |
 | Web widget (CDN) | [`web/packages/widget`](web/packages/widget) | **v0** — embeddable chat widget |
 | React Native | [`web/packages/react-native`](web/packages/react-native) | **v0** — wraps web-core + react |
 | iOS (Swift) | [`ios`](ios) | **v0** — full client + sessions + ring + push |

@@ -19,6 +19,8 @@ export { ChatWidget, type ChatWidgetProps } from './components/ChatWidget.js';
 export { CopilotPanel, type CopilotPanelProps } from './components/CopilotPanel.js';
 export { IncomingCallModal, type IncomingCallModalProps } from './components/IncomingCallModal.js';
 export { ReconnectBanner, type ReconnectBannerProps } from './components/ReconnectBanner.js';
+export { VideoGrid, VideoGridView, TrackVideo, type VideoGridProps, type VideoGridViewProps } from './components/VideoGrid.js';
+export { gridDimensions, fitFor, stageFor, tilesFromRoom, type Tile, type Stage } from './video/layout.js';
 
 // Re-export core types so consumers don't need a direct @voxaflow/web-core import.
 export type {
